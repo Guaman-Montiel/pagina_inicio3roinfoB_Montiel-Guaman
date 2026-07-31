@@ -1,0 +1,202 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+
+    width:100%;
+    height:150px;
+
+    background:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 75px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+
+}
+
+.logo img{
+
+    width:120px;
+
+}
+
+nav ul{
+
+    display:flex;
+    list-style:none;
+    gap:135px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+    color:#222;
+    font-weight:bold;
+    font-size:30px;
+    padding:10px 10px;
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#0077ff;
+
+}
+
+/* Banner */
+
+.banner{
+
+    width:90%;
+    margin:50px auto;
+
+}
+
+.banner img{
+
+    width:100%;
+    height: 600px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+}
+
+
+/* Productos */
+
+.productos{
+
+    width:90%;
+    margin:auto;
+
+    padding-bottom:40px;
+
+}
+
+.productos h2{
+
+    text-align:center;
+    margin-bottom:30px;
+
+}
+
+.contenedor{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.producto{
+
+    background:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+
+    text-align:center;
+
+    padding-bottom:20px;
+
+}
+
+.producto img{
+
+    width:100%;
+    height:300px;
+
+    object-fit:cover;
+
+}
+
+.producto h3{
+
+    margin:20px;
+
+}
+
+.producto button{
+
+    padding:10px 25px;
+
+    background:#0077ff;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+}
+
+.producto button:hover{
+
+    background:#0058b5;
+
+}
+
+@media(max-width:900px){
+
+    .contenedor{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    header{
+
+        flex-direction:column;
+
+        height:auto;
+
+        padding:20px;
+
+    }
+
+    nav ul{
+
+        margin-top:15px;
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .contenedor{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
